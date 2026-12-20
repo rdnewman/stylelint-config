@@ -78,6 +78,13 @@ module.exports = {
     'selector-no-vendor-prefix': true,
     'selector-pseudo-element-colon-notation': 'double',
     'selector-type-case': 'lower',
+    'selector-type-no-unknown': [
+      true,
+      {
+        ignore: ['custom-elements'],
+        ignoreTypes: ['from', 'to'],
+      },
+    ],
     'shorthand-property-no-redundant-values': true,
     'value-keyword-case': 'lower',
     'value-no-invalid': null,
