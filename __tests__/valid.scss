@@ -75,3 +75,7 @@ $map: (
 @mixin offset($distance) {
   top: $distance;
 }
+
+$narrow: "(width <= 30em)";
+
+@custom-media --narrow #{$narrow};

@@ -16,7 +16,7 @@ module.exports = {
     'at-rule-prelude-no-invalid': [
       true,
       {
-        ignoreAtRules: ['media', 'function', 'mixin'],
+        ignoreAtRules: ['media', 'custom-media', 'function', 'mixin'],
       },
     ],
     'color-hex-length': 'long',
