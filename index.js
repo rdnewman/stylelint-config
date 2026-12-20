@@ -13,6 +13,12 @@ module.exports = {
     ],
     'at-charset-rule-no-invalid': null,
     'at-rule-no-unknown': null,
+    'at-rule-prelude-no-invalid': [
+      true,
+      {
+        ignoreAtRules: ['media', 'function', 'mixin'],
+      },
+    ],
     'color-hex-length': 'long',
     'color-named': 'never',
     'comment-whitespace-inside': 'always',

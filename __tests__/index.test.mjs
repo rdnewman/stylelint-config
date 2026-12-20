@@ -62,7 +62,7 @@ describe('with the invalid example', () => {
   });
 
   it('has the correct amount of warnings', () => {
-    assert.equal(result.results[0].warnings.length, 27);
+    assert.equal(result.results[0].warnings.length, 28);
   });
 
   it('flags the correct rules', () => {
@@ -79,6 +79,7 @@ describe('with the invalid example', () => {
         'scss/map-keys-quotes',
         'scss/no-duplicate-dollar-variables',
         'scss/dollar-variable-empty-line-before',
+        'at-rule-prelude-no-invalid',
         'block-no-empty',
         'color-hex-length',
         'color-named',

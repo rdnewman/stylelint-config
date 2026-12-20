@@ -67,3 +67,11 @@ $map: (
     }
   }
 }
+
+@function double($number) {
+  @return $number * 2;
+}
+
+@mixin offset($distance) {
+  top: $distance;
+}
