@@ -1,3 +1,5 @@
+// Shared styles
+@charset "UTF-8";
 @import "partial-name";
 
 $color-variable: #ffffff;
@@ -48,5 +50,20 @@ $map: (
 
   &.child {
     color: $red;
+  }
+}
+
+.button,
+%button {
+  border: 0;
+}
+
+.upload {
+  &::file-selector-button {
+    border: 0;
+
+    &:hover {
+      background-color: $color-variable;
+    }
   }
 }
