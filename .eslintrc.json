@@ -1,6 +1,14 @@
 {
   "extends": ["@thoughtbot/eslint-config/base"],
   "plugins": ["prettier"],
+  "settings": {
+    "import/resolver": {
+      // The default resolver can't read `exports` in package.json, which is
+      // the only place Stylelint declares its entry point. This one can, and
+      // it works for plain JavaScript too.
+      "typescript": {}
+    }
+  },
   "rules": {
     "import/extensions": "off"
   }

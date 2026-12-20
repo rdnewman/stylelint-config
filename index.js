@@ -21,7 +21,7 @@ module.exports = {
       'line-height': [],
     },
     'declaration-property-value-disallowed-list': {
-      '/^transition/': ['/^all /'],
+      '/^(-\\w+-)?transition/': ['/^all /'],
     },
     'declaration-property-value-no-unknown': null,
     'function-url-quotes': 'always',
@@ -71,6 +71,7 @@ module.exports = {
     'selector-type-case': 'lower',
     'shorthand-property-no-redundant-values': true,
     'value-keyword-case': 'lower',
+    'value-no-invalid': null,
     'value-no-vendor-prefix': true,
   },
 };

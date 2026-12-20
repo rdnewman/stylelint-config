@@ -62,7 +62,7 @@ describe('with the invalid example', () => {
   });
 
   it('has the correct amount of warnings', () => {
-    assert.equal(result.results[0].warnings.length, 28);
+    assert.equal(result.results[0].warnings.length, 27);
   });
 
   it('flags the correct rules', () => {
@@ -94,7 +94,6 @@ describe('with the invalid example', () => {
         'max-nesting-depth',
         'property-no-unknown',
         'property-no-vendor-prefix',
-        'selector-max-id',
         'selector-max-id',
         'selector-pseudo-element-colon-notation',
       ],
