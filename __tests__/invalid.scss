@@ -52,3 +52,15 @@ $map: (
     content: "+"
   }
 }
+
+@supports display grid {
+  .grid {
+    display: grid;
+  }
+}
+
+@media screen and {
+  .list {
+    display: block;
+  }
+}

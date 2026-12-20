@@ -37,7 +37,7 @@ own values within the `rules` property:
 {
   "extends": "@thoughtbot/stylelint-config",
   "rules": {
-    "string-quotes": "single"
+    "color-hex-length": "short"
   }
 }
 ```
@@ -48,7 +48,7 @@ You can also turn a rule off, by setting the value of the rule to `null`:
 {
   "extends": "@thoughtbot/stylelint-config",
   "rules": {
-    "string-quotes": null
+    "color-hex-length": null
   }
 }
 ```

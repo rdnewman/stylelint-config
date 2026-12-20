@@ -11,7 +11,14 @@ module.exports = {
         ignoreAnnotations: ['default', 'global'],
       },
     ],
+    'at-charset-rule-no-invalid': null,
     'at-rule-no-unknown': null,
+    'at-rule-prelude-no-invalid': [
+      true,
+      {
+        ignoreAtRules: ['media', 'custom-media', 'function', 'mixin'],
+      },
+    ],
     'color-hex-length': 'long',
     'color-named': 'never',
     'comment-whitespace-inside': 'always',
@@ -21,7 +28,7 @@ module.exports = {
       'line-height': [],
     },
     'declaration-property-value-disallowed-list': {
-      '/^transition/': ['/^all /'],
+      '/^(-\\w+-)?transition/': ['/^all /'],
     },
     'declaration-property-value-no-unknown': null,
     'function-url-quotes': 'always',
@@ -65,12 +72,22 @@ module.exports = {
     'scss/selector-no-redundant-nesting-selector': true,
     'scss/selector-no-union-class-name': true,
     'selector-max-id': 0,
+    'selector-no-invalid': null,
     'selector-no-qualifying-type': true,
+    'selector-no-unmatchable': null,
     'selector-no-vendor-prefix': true,
     'selector-pseudo-element-colon-notation': 'double',
     'selector-type-case': 'lower',
+    'selector-type-no-unknown': [
+      true,
+      {
+        ignore: ['custom-elements'],
+        ignoreTypes: ['from', 'to'],
+      },
+    ],
     'shorthand-property-no-redundant-values': true,
     'value-keyword-case': 'lower',
+    'value-no-invalid': null,
     'value-no-vendor-prefix': true,
   },
 };

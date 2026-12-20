@@ -1,3 +1,5 @@
+// Shared styles
+@charset "UTF-8";
 @import "partial-name";
 
 $color-variable: #ffffff;
@@ -49,4 +51,45 @@ $map: (
   &.child {
     color: $red;
   }
+}
+
+.button,
+%button {
+  border: 0;
+}
+
+.upload {
+  &::file-selector-button {
+    border: 0;
+
+    &:hover {
+      background-color: $color-variable;
+    }
+  }
+}
+
+@function double($number) {
+  @return $number * 2;
+}
+
+@mixin offset($distance) {
+  top: $distance;
+}
+
+$narrow: "(width <= 30em)";
+
+@custom-media --narrow #{$narrow};
+
+@include keyframes(fade) {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+my-widget {
+  display: block;
 }
