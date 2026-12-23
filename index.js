@@ -12,6 +12,7 @@ module.exports = {
       },
     ],
     'at-charset-rule-no-invalid': null,
+    'at-rule-descriptor-value-no-unknown': null,
     'at-rule-no-unknown': null,
     'at-rule-prelude-no-invalid': [
       true,

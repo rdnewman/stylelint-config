@@ -93,3 +93,9 @@ $narrow: "(width <= 30em)";
 my-widget {
   display: block;
 }
+
+$page-margin: 2cm;
+
+@page {
+  margin: $page-margin;
+}
